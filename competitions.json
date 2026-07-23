@@ -83,7 +83,7 @@
     ],
     "applyUrl": "http://oseccn.com/",
     "englishUrl": "",
-    "stage": "Registration",
+    "stage": "Closed",
     "titleCN": "第十二届中国海外学子创业大赛暨国际人才科技创新创业大赛"
   },
   {
@@ -113,7 +113,7 @@
     ],
     "applyUrl": "https://www.gbadoctor.com",
     "englishUrl": "",
-    "stage": "Registration",
+    "stage": "Closed",
     "titleCN": "第三届粤港澳大湾区博士博士后创新创业大赛"
   },
   {
@@ -286,7 +286,8 @@
     "featured": 1,
     "sort_order": 10,
     "source_url": "https://mp.weixin.qq.com/s/mbzejkdyP_zu-75vvOrFKQ",
-    "id": 10
+    "id": 10,
+    "prizeCategory": "small"
   },
   {
     "title": "2026 Hanshan County Innovation & Entrepreneurship Competition",
@@ -311,7 +312,8 @@
     "featured": 0,
     "sort_order": 11,
     "source_url": "https://mp.weixin.qq.com/s/4Pr6McP5fq2PW_u9woj3UQ",
-    "id": 11
+    "id": 11,
+    "prizeCategory": "small"
   },
   {
     "title": "2026 Jiangxi Province 2nd High-Level Talent Innovation & Entrepreneurship Competition",
@@ -337,7 +339,8 @@
     "featured": 1,
     "sort_order": 12,
     "source_url": "https://mp.weixin.qq.com/s/BBjXkKmPBdOkXPdAvwXYA",
-    "id": 12
+    "id": 12,
+    "prizeCategory": "large"
   },
   {
     "title": "2026 Zhihui Taicang International Innovation & Entrepreneurship Competition",
@@ -362,7 +365,8 @@
     "featured": 0,
     "sort_order": 13,
     "source_url": "https://mp.weixin.qq.com/s/U7JuMVQ2eqmFySvoEeowkw",
-    "id": 13
+    "id": 13,
+    "prizeCategory": "medium"
   },
   {
     "title": "2026 Global Innovation & Entrepreneurship Competition — Gathering Talents in Xiamen",
@@ -388,7 +392,8 @@
     "featured": 0,
     "sort_order": 14,
     "source_url": "https://www.jinxuebao.com/",
-    "id": 14
+    "id": 14,
+    "prizeCategory": "medium"
   },
   {
     "title": "2026 Ningbo Qianwan New Area High-Quality Development Innovation & Entrepreneurship Competition",
@@ -413,7 +418,8 @@
     "featured": 0,
     "sort_order": 15,
     "source_url": "https://hitech.5050plan.com/#/index?code=STgnuOFy6jeX4SCJgvNtcQ%3D%3D%0D%0A",
-    "id": 15
+    "id": 15,
+    "prizeCategory": "medium"
   },
   {
     "title": "2026 Shangcheng 5th Golden Boot Running Innovation & Entrepreneurship Competition",
@@ -438,6 +444,460 @@
     "featured": 0,
     "sort_order": 16,
     "source_url": "https://cxcy.jxcit.gov.cn/",
-    "id": 16
+    "id": 16,
+    "prizeCategory": "small"
+  },
+  {
+    "id": 17,
+    "title": "2026 Global Artificial Intelligence Innovation and Entrepreneurship Competition",
+    "titleCN": "2026全球人工智能创新创业大赛",
+    "city": "Hangzhou, Zhejiang",
+    "deadline": "2026-08-31",
+    "prize": "¥300K total + up to ¥15M policy support (R&D + rental subsidies + fund investment + computing power)",
+    "prizeCategory": "medium",
+    "industries": [
+      "AI",
+      "Robotics",
+      "General"
+    ],
+    "level": "National",
+    "desc": "Hosted by CAAI (Chinese Association for Artificial Intelligence). Focus on LLMs, AGI, embodied AI, low-altitude economy, quantum computing, and AI+ applications. Startup and Growth groups.",
+    "highlights": [
+      "CAAI-hosted, launched July 2026 at GAITC",
+      "Up to ¥6M R&D subsidy + ¥1.5M rental subsidy for finalists",
+      "Angel fund up to ¥10M available",
+      "Aligned with Yuhang District AI industrial policies",
+      "TusStar incubator network benefits for finalists"
+    ],
+    "applyUrl": "https://gaiiec.caai.cn/",
+    "englishUrl": "https://gaiiec.caai.cn/",
+    "stage": "Registration",
+    "featured": 1,
+    "sort_order": 17
+  },
+  {
+    "id": 18,
+    "title": "2026 China Optics Valley 3551 International Entrepreneurship Competition",
+    "titleCN": "2026中国光谷3551国际创业大赛",
+    "city": "Wuhan, Hubei",
+    "deadline": "2026-09-30",
+    "prize": "¥12.5M total (10 Grand Prizes × ¥1M each) + up to ¥10M policy support + ¥20M equity + ¥30M loans",
+    "prizeCategory": "huge",
+    "industries": [
+      "AI",
+      "Semiconductors",
+      "Biotech & Pharma",
+      "Optoelectronics",
+      "General"
+    ],
+    "level": "City",
+    "desc": "11th edition. 17-year brand. Four tracks: Optoelectronics, IC, Life Health, AI. Four regions: Beijing-Tianjin-Hebei, Yangtze Delta, Greater Bay Area, Europe. Startup and Growth groups.",
+    "highlights": [
+      "10 Grand Prizes of ¥1M each — direct access to 3551 Talent program",
+      "Four tracks led by industry champions (YOFC, JFS Lab, Humanwell, Digital Media Group)",
+      "Four competition regions covering global innovation hubs",
+      "CEO bootcamp, monthly capital matchmaking, travel subsidies",
+      "¥5,000 talent scout bonus for successful referrals"
+    ],
+    "applyUrl": "https://www.3551.org.cn/",
+    "englishUrl": "",
+    "stage": "Registration",
+    "featured": 1,
+    "sort_order": 18
+  },
+  {
+    "id": 19,
+    "title": "5th Shijiazhuang 'Haishi Cup' High-Level Talent Innovation & Entrepreneurship Competition",
+    "titleCN": "第五届石家庄“海石杯”高层次人才创新创业大赛",
+    "city": "Shijiazhuang, Hebei",
+    "deadline": "2026-09-30",
+    "prize": "¥50K max + landing startup fund + ¥5M–¥50M industrial chain support + talent green card",
+    "prizeCategory": "medium",
+    "industries": [
+      "Semiconductors",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "AI",
+      "General"
+    ],
+    "level": "City",
+    "desc": "5th edition. Hosted by Shijiazhuang Municipal Government. Four tracks: Next-Gen Electronics, Biomedicine, Advanced Equipment Manufacturing, Modern Agriculture & Food. Three competition regions: Overseas, Northern (Beijing), Southern (Shanghai).",
+    "highlights": [
+      "Four tracks: Electronics, Biomedicine, Advanced Equipment, Agriculture & Food",
+      "Three regions: Overseas, Northern (Beijing prelims), Southern (Shanghai prelims)",
+      "4 First Prizes, 12 Second Prizes, 20 Third Prizes + Excellence Awards",
+      "Landing support: startup fund + ¥5M–¥50M for key industrial chain projects",
+      "Talent green card + Yanzhao Elite Service Card benefits"
+    ],
+    "applyUrl": "https://www.sjztalents.com/",
+    "englishUrl": "",
+    "stage": "Registration",
+    "featured": 1,
+    "sort_order": 19
+  },
+  {
+    "id": 20,
+    "title": "6th Tianjin 'Haihe Elite' Overseas Talent Entrepreneurship Competition",
+    "titleCN": "第六届天津市“海河英才”海外人才创业赛",
+    "city": "Tianjin",
+    "deadline": "2026-08-31",
+    "prize": "1st: ¥200K (¥40K on-site + ¥160K landing), 2nd: ¥100K (¥20K + ¥80K), 3rd: ¥60K (¥10K + ¥50K)",
+    "prizeCategory": "medium",
+    "industries": [
+      "AI",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "New Energy",
+      "New Materials",
+      "General"
+    ],
+    "level": "City",
+    "desc": "6th edition. Co-hosted by Tianjin HR Bureau and Huawei. 6 groups: Next-Gen IT & AI, Biomedicine & Health, High-End Equipment & Robotics, New Energy & Materials, Modern Agriculture & Wetland Ecology, Comprehensive.",
+    "highlights": [
+      "Co-hosted by Huawei Technologies",
+      "6 specialized competition groups",
+      "Landing bonus: ¥160K for 1st prize winners who register in Tianjin within 1 year",
+      "Talent scout 'Bole Award': up to ¥3,000 per successful referral",
+      "Priority access to incubators, investment, loans, and talent programs"
+    ],
+    "applyUrl": "https://tjshhyccyds.tjrc.com.cn/overseas",
+    "englishUrl": "",
+    "stage": "Registration",
+    "featured": 1,
+    "sort_order": 20
+  },
+  {
+    "id": 21,
+    "title": "2026 Global 'Ke Piao' Innovation and Entrepreneurship Competition",
+    "titleCN": "2026全球科漂创新创业大赛",
+    "city": "Hefei, Anhui",
+    "deadline": "2026-07-31",
+    "prize": "¥4.2M total prize pool + ¥100M Dream Fund + policy support",
+    "prizeCategory": "large",
+    "industries": [
+      "AI",
+      "New Energy",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "Semiconductors",
+      "General"
+    ],
+    "level": "City",
+    "desc": "World's first competition targeting 'Ke Piao' (out-of-province and overseas tech talent aiming for Anhui/Hefei). Three tracks covering 20+ frontier directions: AI, low-altitude economy, quantum, embodied intelligence.",
+    "highlights": [
+      "World's first 'Ke Piao' targeted competition",
+      "¥4.2M prize pool + ¥100M Dream Fund",
+      "Three tracks covering 20+ directions: AI, low-altitude economy, quantum, embodied intelligence",
+      "Full-process tech manager escort service from registration to landing",
+      "Priority access to 'Ke Piao Community' with free accommodation and workspace"
+    ],
+    "applyUrl": "https://gowithdream.guitek.cn/",
+    "englishUrl": "",
+    "stage": "Registration",
+    "featured": 1,
+    "sort_order": 21
+  },
+  {
+    "id": 22,
+    "title": "2026 Chongqing Overseas Returnee Talent Innovation & Entrepreneurship Competition",
+    "titleCN": "2026年重庆市留学回国人才创新创业大赛",
+    "city": "Chongqing",
+    "deadline": "2026-09-15",
+    "prize": "Gold: ¥100K, Silver: ¥50K, Bronze: ¥30K + landing grant up to ¥300K + talent card benefits",
+    "prizeCategory": "medium",
+    "industries": [
+      "AI",
+      "New Energy",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "Aerospace",
+      "General"
+    ],
+    "level": "City",
+    "desc": "Focus on Chengdu-Chongqing dual-city economic circle. Two tracks: Innovation (pre-registration) and Entrepreneurship (registered startups after June 2021). Open to overseas talent with 1+ year abroad experience.",
+    "highlights": [
+      "Chengdu-Chongqing dual-city economic circle focus",
+      "Two tracks: Innovation (pre-reg) and Entrepreneurship (registered)",
+      "Gold winners get direct access to senior title promotion green channel",
+      "Landing grant: ¥300K for Gold entrepreneurship projects",
+      "New Chongqing Talent Card D-class benefits for Gold winners"
+    ],
+    "applyUrl": "https://ggfw.rlsbj.cq.gov.cn/rc/rctp/lxhgry/oneThing/",
+    "englishUrl": "",
+    "stage": "Registration",
+    "featured": 0,
+    "sort_order": 22
+  },
+  {
+    "id": 23,
+    "title": "2026 Qingdao Overseas Talents Innovation & Entrepreneurship Competition",
+    "titleCN": "2026中国青岛留学人员创新创业大赛",
+    "city": "Qingdao, Shandong",
+    "deadline": "2026-07-31",
+    "prize": "1st: ¥100K, 2nd (×5): ¥50K, 3rd (×6): ¥25K + landing support + incubation benefits",
+    "prizeCategory": "small",
+    "industries": [
+      "AI",
+      "Marine Economy",
+      "Biotech & Pharma",
+      "New Energy",
+      "General"
+    ],
+    "level": "City",
+    "desc": "Overseas + domestic dual-track. Focus on AI, marine economy, biotech. Winners get priority access to Qingdao Overseas Talents Startup Parks with 3-year rent reduction.",
+    "highlights": [
+      "Overseas track + domestic track, 30 finalists total",
+      "Winners must register company in Qingdao by Oct 15, 2026",
+      "Priority park entry with 3-year rent reduction",
+      "Full lifecycle support: policy + industry + capital + platform",
+      "Part of Qingdao '10+1' Innovative Industry System"
+    ],
+    "applyUrl": "https://hrss.qingdao.gov.cn/cy/activity/competitionSpecialPage.html",
+    "englishUrl": "",
+    "stage": "Registration",
+    "featured": 0,
+    "sort_order": 23
+  },
+  {
+    "id": 24,
+    "title": "2026 'Maker in China' SME Innovation and Entrepreneurship Global Contest",
+    "titleCN": "2026“创客中国”国际中小企业创新创业大赛（境外区域赛）",
+    "city": "Guangzhou (Finals)",
+    "deadline": "2026-11-30",
+    "prize": "Trophies + certificates + full-cycle matchmaking services + landing support",
+    "prizeCategory": "small",
+    "industries": [
+      "General",
+      "AI",
+      "Advanced Manufacturing",
+      "Biotech & Pharma",
+      "New Energy"
+    ],
+    "level": "National",
+    "desc": "Hosted by MIIT SME Development Center. Chapters in Hong Kong, Macao, ASEAN, Korea, Singapore. Enterprise and Maker tracks. Grand Final in Guangzhou, Nov 2026.",
+    "highlights": [
+      "MIIT-hosted national competition",
+      "Overseas chapters: HK, Macao, ASEAN, Korea, Singapore + rolling global submissions",
+      "Pre-contest, during-contest, post-contest full-cycle matchmaking",
+      "Priority access to national SME cooperation zones and incubators",
+      "Free to enter; non-mainland Chinese nationals only"
+    ],
+    "applyUrl": "https://www.chinasme.org.cn/",
+    "englishUrl": "",
+    "stage": "Registration",
+    "featured": 0,
+    "sort_order": 24
+  },
+  {
+    "id": 25,
+    "title": "2026 Hangzhou 'Maker World · Future Ahead' Overseas High-Level Talent Competition",
+    "titleCN": "创客天下·杭向未来 2026杭州市海外高层次人才创新创业大赛",
+    "city": "Hangzhou, Zhejiang",
+    "deadline": "2026-05-31",
+    "prize": "1st: ¥200K, 2nd: ¥100K, 3rd: ¥50K + landing grant ¥2M–¥5M",
+    "prizeCategory": "huge",
+    "industries": [
+      "AI",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "General"
+    ],
+    "level": "City",
+    "desc": "Hangzhou's flagship overseas talent competition. Main competition + 3 special competitions (Foreign Talent, AI+Biomedicine, Brain-inspired Intelligence) + Western Revitalization track. Co-supported by Alibaba, Geely, Ant Group.",
+    "highlights": [
+      "Main competition + 3 special competitions + Western Revitalization track",
+      "Co-supported by Alibaba, Geely, Ant Group, Beta Pharma",
+      "Landing grant: ¥5M for 1st, ¥3M for 2nd, ¥2M for 3rd",
+      "Overseas talent + non-Chinese foreigners eligible (master's degree or above)",
+      "8 editions since 2018, 12,000+ projects"
+    ],
+    "applyUrl": "https://rchkt.hrss.hangzhou.gov.cn/page/competition.html",
+    "englishUrl": "",
+    "stage": "Closed",
+    "featured": 0,
+    "sort_order": 25
+  },
+  {
+    "id": 26,
+    "title": "2026 NICE Innovation and Entrepreneurship Competition — Overseas & HK/Macao/Taiwan Finals",
+    "titleCN": "2026 NICE创新创业大赛海外及港澳台专场",
+    "city": "Yangtze River Delta (Hong Kong Finals)",
+    "deadline": "2026-03-31",
+    "prize": "Gold: ¥300K work fund + up to ¥30M grant + full landing support",
+    "prizeCategory": "huge",
+    "industries": [
+      "AI",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "New Energy",
+      "General"
+    ],
+    "level": "Regional",
+    "desc": "Hosted by Yangtze River Delta National Innovation Center. 3rd edition. First overseas finals in Hong Kong (July 11, 2026). 39 countries/regions, nearly 200 projects. Full-process tech expert escort.",
+    "highlights": [
+      "Yangtze River Delta National Innovation Center hosted",
+      "First overseas finals in Hong Kong (July 11, 2026)",
+      "39 countries/regions, nearly 200 projects in 2026",
+      "Gold winners appointed as 'Project Managers' with ¥300K work fund",
+      "Up to ¥30M grant-funding hybrid for selected projects"
+    ],
+    "applyUrl": "https://www.nice.org.cn/",
+    "englishUrl": "",
+    "stage": "Closed",
+    "featured": 0,
+    "sort_order": 26
+  },
+  {
+    "id": 27,
+    "title": "9th Nanning Overseas Talent Innovation & Entrepreneurship Competition",
+    "titleCN": "第九届中国·南宁海（境）外人才创新创业大赛",
+    "city": "Nanning, Guangxi",
+    "deadline": "2026-05-31",
+    "prize": "1st landing: ¥500K–¥5M + ¥200M investment fund + ASEAN AI special track",
+    "prizeCategory": "large",
+    "industries": [
+      "AI",
+      "Semiconductors",
+      "New Materials",
+      "New Energy",
+      "Biotech & Pharma",
+      "General"
+    ],
+    "level": "City",
+    "desc": "9th edition since 2018. Nanning's core global talent platform. Part of Guangxi 'AI Empowering All Industries Super League'. 6 preliminary stations: Beijing, Shanghai, Shenzhen, Paris, Singapore, Bangkok.",
+    "highlights": [
+      "9 editions since 2018, core platform for China-ASEAN cooperation",
+      "Four tracks + ASEAN AI special sub-track",
+      "6 preliminary stations across China and overseas",
+      "¥200M investment fund for winning enterprises",
+      "Direct access to Nanning 'Yongjiang Plan' talent program"
+    ],
+    "applyUrl": "http://www.nieiec.com/",
+    "englishUrl": "",
+    "stage": "Closed",
+    "featured": 0,
+    "sort_order": 27
+  },
+  {
+    "id": 28,
+    "title": "6th Shanghai Global Talents Innovation & Entrepreneurship Competition (Hai Ju Ying Cai)",
+    "titleCN": "第六届“海聚英才”全球创新创业大赛",
+    "city": "Shanghai",
+    "deadline": "2026-05-31",
+    "prize": "6 Gold / 24 Silver / 48 Bronze / 120 Excellence + up to ¥100M credit loans + talent housing",
+    "prizeCategory": "huge",
+    "industries": [
+      "Semiconductors",
+      "Biotech & Pharma",
+      "AI",
+      "Green Tech",
+      "Advanced Manufacturing",
+      "Consumer"
+    ],
+    "level": "City",
+    "desc": "Shanghai's flagship talent competition. 40 global competition zones across 5 continents + 16 Chinese cities. 6 core tracks + 3 special tracks. 41,851+ projects. Winners eligible for Shanghai Magnolia Talent Plan.",
+    "highlights": [
+      "40 global competition zones across 5 continents + 16 Chinese cities",
+      "6 core tracks: IC, Biomedicine, AI, Green & Low-Carbon, High-End Equipment, Fashion Consumption",
+      "Special tracks: AI for Science, One Person Company, Returning Participants",
+      "Up to ¥100M corporate credit loans for winners",
+      "Up to 300m² free office space + talent housing benefits"
+    ],
+    "applyUrl": "https://www.hello-sh.com/haijuTalent/",
+    "englishUrl": "https://english.shanghai.gov.cn/en-Latest-TalentsinShanghai/20260420/be526a6b385949b6b82c48192450faf5.html",
+    "stage": "Closed",
+    "featured": 0,
+    "sort_order": 28
+  },
+  {
+    "id": 29,
+    "title": "2026 Wuxi 'Taihu Cup' International Elite Innovation & Entrepreneurship Competition",
+    "titleCN": "2026中国无锡“太湖杯”国际精英创新创业大赛",
+    "city": "Wuxi, Jiangsu",
+    "deadline": "2026-06-30",
+    "prize": "1st: ¥100K, 2nd: ¥50K, 3rd: ¥10K + direct Taihu Talent Plan access + ¥10M loan",
+    "prizeCategory": "large",
+    "industries": [
+      "AI",
+      "Semiconductors",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "New Energy",
+      "Aerospace",
+      "General"
+    ],
+    "level": "City",
+    "desc": "Thousands of projects from 15+ countries. 10 industry tracks. 8 domestic city competition zones + international team group. First OPC special track.",
+    "highlights": [
+      "15+ countries, thousands of projects",
+      "10 tracks: AI+, quantum, embodied intelligence, brain-computer interface, etc.",
+      "8 city zones: Harbin, Hangzhou, Hefei, Guangzhou, Guiyang, Xiamen, Chengdu, Wuxi",
+      "International team group: 20 to due diligence, 10 to finals",
+      "1st prize directly enters 'Taihu Talent Plan' Category B; can apply for Category A"
+    ],
+    "applyUrl": "https://www.wxctiiec.com/",
+    "englishUrl": "",
+    "stage": "Closed",
+    "featured": 0,
+    "sort_order": 29
+  },
+  {
+    "id": 30,
+    "title": "2026 Hunan (International) Innovation & Entrepreneurship Competition",
+    "titleCN": "2026年湖南省（国际）创新创业大赛",
+    "city": "Changsha, Hunan",
+    "deadline": "2026-06-30",
+    "prize": "Main: up to ¥1M; 'Malanshan Cup' Global: up to ¥500K; Disruptive Tech: ¥200K",
+    "prizeCategory": "huge",
+    "industries": [
+      "AI",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "New Energy",
+      "General"
+    ],
+    "level": "Provincial",
+    "desc": "12th edition. Four sections: Main Competition (5 tracks), 'Malanshan Cup' Global (audiovisual tech), Disruptive Technology, Professional Competitions. Overseas projects get proportional advancement guarantee.",
+    "highlights": [
+      "12 editions, 26,000+ projects, 10,000+ enterprises cultivated",
+      "'Malanshan Cup' Global: audiovisual data, AI video generation, immersive tech",
+      "Overseas projects get proportional advancement guarantee at each stage",
+      "Winning projects directly enter Malanshan 'Ma Ju Plan' for landing",
+      "¥13B+ investment + ¥24B+ loan credit facilitated historically"
+    ],
+    "applyUrl": "http://hnkjy.kjt.hunan.gov.cn/main/#/login",
+    "englishUrl": "",
+    "stage": "Closed",
+    "featured": 0,
+    "sort_order": 30
+  },
+  {
+    "id": 31,
+    "title": "2nd 'Talent Gathering in Fujian · Luring the World' Global Innovation & Entrepreneurship Competition",
+    "titleCN": "第二届“才聚八闽·鹭引五洲”全球创新创业大赛",
+    "city": "Xiamen, Fujian",
+    "deadline": "2026-06-30",
+    "prize": "Up to ¥5M (Xiamen Double Hundred Plan) + Fujian Hundred Talents Plan up to ¥2M + VC follow-up",
+    "prizeCategory": "large",
+    "industries": [
+      "AI",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "General"
+    ],
+    "level": "Provincial",
+    "desc": "Hosted by Xiamen Torch Group. Focus on Fujian '555X' industrial system. Three tracks: Electronic Information, Biotechnology, Advanced Manufacturing. 683 projects from 39 countries in 2025 inaugural edition.",
+    "highlights": [
+      "683 projects from 39 countries in 2025 inaugural edition",
+      "Three tracks: Electronic Information, Biotechnology, Advanced Manufacturing",
+      "'Scenario + Incubation + Fund Investment' integrated support model",
+      "Winners can certify as Fujian provincial high-level talent via competition",
+      "20 projects from 2025 edition already landed in Fujian"
+    ],
+    "applyUrl": "https://www.fujiantalent.com",
+    "englishUrl": "",
+    "stage": "Closed",
+    "featured": 0,
+    "sort_order": 31
   }
 ]
