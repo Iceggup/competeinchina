@@ -26,7 +26,8 @@
     "applyUrl": "https://www.chytalents.gov.cn/",
     "englishUrl": "https://exploreitec.com/",
     "stage": "Registration",
-    "titleCN": "第十四届朝阳国际人才创业大会（ITEC 2026）全球创业赛"
+    "titleCN": "第十四届朝阳国际人才创业大会（ITEC 2026）全球创业赛",
+    "featured": 1
   },
   {
     "id": 2,
@@ -56,7 +57,8 @@
     "applyUrl": "https://www.itcsz.cn/",
     "englishUrl": "",
     "stage": "Registration",
-    "titleCN": "中国深圳创新创业大赛国际赛（第十届）"
+    "titleCN": "中国深圳创新创业大赛国际赛（第十届）",
+    "featured": 1
   },
   {
     "id": 3,
@@ -84,7 +86,8 @@
     "applyUrl": "http://oseccn.com/",
     "englishUrl": "",
     "stage": "Closed",
-    "titleCN": "第十二届中国海外学子创业大赛暨国际人才科技创新创业大赛"
+    "titleCN": "第十二届中国海外学子创业大赛暨国际人才科技创新创业大赛",
+    "featured": 0
   },
   {
     "id": 4,
@@ -114,7 +117,8 @@
     "applyUrl": "https://www.gbadoctor.com",
     "englishUrl": "",
     "stage": "Closed",
-    "titleCN": "第三届粤港澳大湾区博士博士后创新创业大赛"
+    "titleCN": "第三届粤港澳大湾区博士博士后创新创业大赛",
+    "featured": 0
   },
   {
     "id": 5,
@@ -144,7 +148,8 @@
     "applyUrl": "https://www.hicool.com/",
     "englishUrl": "https://english.beijing.gov.cn/beijinginfo/sci/event/202602/t20260212_4511406.html",
     "stage": "Closed",
-    "titleCN": "HICOOL 2026 全球创业者峰会暨创业大赛"
+    "titleCN": "HICOOL 2026 全球创业者峰会暨创业大赛",
+    "featured": 0
   },
   {
     "id": 6,
@@ -172,7 +177,8 @@
     "applyUrl": "https://hzinnovation2026.tilda.ws",
     "englishUrl": "https://gitp.asia/events/2026-hangzhou-innovation-entrepreneurship-competition-for-overseas-talent/",
     "stage": "Closed",
-    "titleCN": "2026 杭州海外高层次人才创新创业大赛"
+    "titleCN": "2026 杭州海外高层次人才创新创业大赛",
+    "featured": 0
   },
   {
     "id": 7,
@@ -202,7 +208,8 @@
     "applyUrl": "https://www.startup-sh.cn/cyds/en",
     "englishUrl": "https://english.shanghai.gov.cn/en-Latest-TalentsinShanghai/20260403/3859e68d8a914d2bbbe259f63b8c188c.html",
     "stage": "Closed",
-    "titleCN": "2026「创·在上海」国际创新创业大赛"
+    "titleCN": "2026「创·在上海」国际创新创业大赛",
+    "featured": 0
   },
   {
     "id": 8,
@@ -232,7 +239,8 @@
     "applyUrl": "http://jssrcfwypt.org.cn/",
     "englishUrl": "https://www.competehub.dev/en/competitions/urls9c6eac19cb34044d592577536b186d18",
     "stage": "Closed",
-    "titleCN": "2026「赢在南京」海外人才创业大赛"
+    "titleCN": "2026「赢在南京」海外人才创业大赛",
+    "featured": 0
   },
   {
     "id": 9,
@@ -260,7 +268,8 @@
     "applyUrl": "https://www.gdoverseas.org.cn/",
     "englishUrl": "",
     "stage": "Closed",
-    "titleCN": "2026 广东「侨创赛」(AI+) 海外侨界创新创业大赛"
+    "titleCN": "2026 广东「侨创赛」(AI+) 海外侨界创新创业大赛",
+    "featured": 0
   },
   {
     "title": "2026 Longquan Thermal Management Industry Innovation & Entrepreneurship Competition",
@@ -283,7 +292,7 @@
       "Government landing support"
     ],
     "stage": "Registration",
-    "featured": 1,
+    "featured": 0,
     "sort_order": 10,
     "source_url": "https://mp.weixin.qq.com/s/mbzejkdyP_zu-75vvOrFKQ",
     "id": 10,
@@ -336,7 +345,7 @@
       "Global talent recruitment"
     ],
     "stage": "Registration",
-    "featured": 1,
+    "featured": 0,
     "sort_order": 12,
     "source_url": "https://mp.weixin.qq.com/s/BBjXkKmPBdOkXPdAvwXYA",
     "id": 12,
@@ -594,7 +603,7 @@
     "applyUrl": "https://gowithdream.guitek.cn/",
     "englishUrl": "",
     "stage": "Registration",
-    "featured": 1,
+    "featured": 0,
     "sort_order": 21
   },
   {
@@ -625,7 +634,7 @@
     "applyUrl": "https://ggfw.rlsbj.cq.gov.cn/rc/rctp/lxhgry/oneThing/",
     "englishUrl": "",
     "stage": "Registration",
-    "featured": 0,
+    "featured": 1,
     "sort_order": 22
   },
   {
@@ -655,7 +664,7 @@
     "applyUrl": "https://hrss.qingdao.gov.cn/cy/activity/competitionSpecialPage.html",
     "englishUrl": "",
     "stage": "Registration",
-    "featured": 0,
+    "featured": 1,
     "sort_order": 23
   },
   {
@@ -685,7 +694,7 @@
     "applyUrl": "https://www.chinasme.org.cn/",
     "englishUrl": "",
     "stage": "Registration",
-    "featured": 0,
+    "featured": 1,
     "sort_order": 24
   },
   {
