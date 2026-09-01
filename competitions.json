@@ -25,9 +25,9 @@
     ],
     "applyUrl": "https://www.chytalents.gov.cn/",
     "englishUrl": "https://exploreitec.com/",
-    "stage": "Registration",
+    "stage": "Closed",
     "titleCN": "第十四届朝阳国际人才创业大会（ITEC 2026）全球创业赛",
-    "featured": 1
+    "featured": 0
   },
   {
     "id": 2,
@@ -56,9 +56,9 @@
     ],
     "applyUrl": "https://www.itcsz.cn/",
     "englishUrl": "",
-    "stage": "Registration",
+    "stage": "Closed",
     "titleCN": "中国深圳创新创业大赛国际赛（第十届）",
-    "featured": 1
+    "featured": 0
   },
   {
     "id": 3,
@@ -291,7 +291,7 @@
       "Industry chain integration",
       "Government landing support"
     ],
-    "stage": "Registration",
+    "stage": "Closed",
     "featured": 0,
     "sort_order": 10,
     "source_url": "https://mp.weixin.qq.com/s/mbzejkdyP_zu-75vvOrFKQ",
@@ -344,7 +344,7 @@
       "¥1–3M per award + landing subsidies",
       "Global talent recruitment"
     ],
-    "stage": "Registration",
+    "stage": "Closed",
     "featured": 0,
     "sort_order": 12,
     "source_url": "https://mp.weixin.qq.com/s/BBjXkKmPBdOkXPdAvwXYA",
@@ -370,7 +370,7 @@
       "Priority landing support",
       "Advanced manufacturing focus"
     ],
-    "stage": "Registration",
+    "stage": "Closed",
     "featured": 0,
     "sort_order": 13,
     "source_url": "https://mp.weixin.qq.com/s/U7JuMVQ2eqmFySvoEeowkw",
@@ -449,7 +449,7 @@
       "Digital economy & cultural creativity",
       "District-level talent benefits"
     ],
-    "stage": "Registration",
+    "stage": "Closed",
     "featured": 0,
     "sort_order": 16,
     "source_url": "https://cxcy.jxcit.gov.cn/",
@@ -480,8 +480,8 @@
     ],
     "applyUrl": "https://gaiiec.caai.cn/",
     "englishUrl": "https://gaiiec.caai.cn/",
-    "stage": "Registration",
-    "featured": 1,
+    "stage": "Closed",
+    "featured": 0,
     "sort_order": 17
   },
   {
@@ -571,8 +571,8 @@
     ],
     "applyUrl": "https://tjshhyccyds.tjrc.com.cn/overseas",
     "englishUrl": "",
-    "stage": "Registration",
-    "featured": 1,
+    "stage": "Closed",
+    "featured": 0,
     "sort_order": 20
   },
   {
@@ -602,7 +602,7 @@
     ],
     "applyUrl": "https://gowithdream.guitek.cn/",
     "englishUrl": "",
-    "stage": "Registration",
+    "stage": "Closed",
     "featured": 0,
     "sort_order": 21
   },
@@ -663,8 +663,8 @@
     ],
     "applyUrl": "https://hrss.qingdao.gov.cn/cy/activity/competitionSpecialPage.html",
     "englishUrl": "",
-    "stage": "Registration",
-    "featured": 1,
+    "stage": "Closed",
+    "featured": 0,
     "sort_order": 23
   },
   {
@@ -908,5 +908,67 @@
     "stage": "Closed",
     "featured": 0,
     "sort_order": 31
+  },
+  {
+    "id": 32,
+    "title": "2026 Guangzhou Science & Technology Innovation and Entrepreneurship Competition — Global Edition",
+    "titleCN": "2026广州科技创新创业大赛全球赛",
+    "city": "Guangzhou, Guangdong",
+    "deadline": "2026-09-07",
+    "prize": "¥2M total cash + HKUST Million Dollar Competition prize pool + landing support",
+    "industries": [
+      "AI",
+      "Semiconductors",
+      "Biotech & Pharma",
+      "Advanced Manufacturing",
+      "New Energy",
+      "General"
+    ],
+    "level": "City",
+    "desc": "Upgraded from the former GBA/HK-Macao-Taiwan track to a Global Edition in 2026. Co-hosted by Guangzhou Municipal Science & Technology Bureau and HKUST. Global project recruitment with HK-Macao-Taiwan and overseas tracks. Cash prize total of ¥2 million.",
+    "highlights": [
+      "Upgraded to Global Edition in 2026 — HK-Macao-Taiwan + overseas tracks",
+      "Co-hosted by Guangzhou Sci-Tech Bureau & HKUST Million Dollar Competition",
+      "¥2M total cash prize pool",
+      "Global recruitment for projects planning to settle in Guangzhou",
+      "Cross-border landing + investment matchmaking ecosystem"
+    ],
+    "applyUrl": "https://1m.hkust.edu.hk",
+    "englishUrl": "https://1m.hkust.edu.hk",
+    "stage": "Registration",
+    "featured": 1,
+    "sort_order": 32,
+    "prizeCategory": "large",
+    "source_url": "https://kjj.gz.gov.cn/xxgk/zwdt/tztg/wjgg/content/post_10964317.html"
+  },
+  {
+    "id": 33,
+    "title": "2026 Guandu 'Cai Chuang Free Trade' International Innovation & Entrepreneurship Competition (4th)",
+    "titleCN": "2026年第四届官渡区\"才创自贸\"国际创新创业大赛",
+    "city": "Kunming, Yunnan",
+    "deadline": "2026-09-06",
+    "prize": "Attractive award + landing support + free-trade zone policy benefits",
+    "industries": [
+      "Cross-border E-commerce",
+      "Digital Economy",
+      "Advanced Manufacturing",
+      "New Energy",
+      "General"
+    ],
+    "level": "District",
+    "desc": "4th edition. Hosted by Guandu District, Kunming. Main track in Kunming plus overseas sub-track in Ho Chi Minh City, Vietnam. Preliminary round judged online in September.",
+    "highlights": [
+      "4th edition — Kunming main track + overseas sub-track (Ho Chi Minh City, Vietnam)",
+      "Free trade zone policy support for winning projects",
+      "Global open recruitment, online prelims in September",
+      "Cross-border trade & digital economy focus"
+    ],
+    "applyUrl": "https://m.huodongxing.com/event/2875877085800",
+    "englishUrl": "",
+    "stage": "Registration",
+    "featured": 1,
+    "sort_order": 33,
+    "prizeCategory": "medium",
+    "source_url": "http://www.kmgd.gov.cn/c/2026-08-05/7167131.shtml"
   }
 ]
