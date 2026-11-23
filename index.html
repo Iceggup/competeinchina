@@ -579,7 +579,7 @@
   .concierge-how-step p { font-size: 11.5px; color: var(--text-secondary); line-height: 1.5; }
   .concierge-cta {
     text-align: center; padding: 20px 0;
-    position: sticky; bottom: 0; z-index: 50;
+    position: relative; z-index: 1;
     background: linear-gradient(0deg, var(--bg) 60%, transparent);
     padding: 24px 0 20px;
   }
@@ -1209,6 +1209,8 @@
     opacity: 0.6;
   }
 </style>
+  <!-- visual layer (externalized) -->
+  <link rel="stylesheet" href="visual.css">
 </head>
 <body>
 
@@ -1220,8 +1222,7 @@
   </div>
   <div class="nav-links">
     <a class="nav-link active" data-page="browse" data-i18n="nav_comp" onclick="showPage('browse')">Competitions</a>
-    <a class="nav-link" data-page="cities" data-i18n="nav_cities" onclick="showPage('cities')">Explore Cities</a>
-    <a class="nav-link" data-page="organizers" data-i18n="nav_org" onclick="showPage('organizers')">For Organizers</a>
+  <a class="nav-link" data-page="landing" data-i18n="nav_landing" onclick="showPage('landing')">Landing</a>
     <a class="nav-link" data-page="how" data-i18n="nav_how" onclick="showPage('how')">How It Works</a>
     <a class="nav-link" data-page="dashboard" data-i18n="nav_dash" onclick="showPage('dashboard')">Dashboard</a>
     <a class="social-link" href="https://www.linkedin.com/company/tech-in-bridge/?viewAsMember=true" target="_blank" title="Techinbridge on LinkedIn">
@@ -1250,15 +1251,15 @@
       <div class="hero-stat"><div class="hero-stat-num">12</div><div class="hero-stat-label" data-i18n="hero_stat4">Industry Tracks</div></div>
     </div>
     <div class="hero-cta">
-      <button class="btn-primary" onclick="openSignup()">Get Started <span class="arrow">→</span></button>
-      <button class="btn-secondary" onclick="showPage('how')">How It Works</button>
+      <button class="btn-primary" data-i18n="hero_cta1" onclick="openSignup()">Get Started <span class="arrow">→</span></button>
+      <button class="btn-secondary" data-i18n="hero_cta2" onclick="showPage('how')">How It Works</button>
     </div>
   </div>
 
   <!-- Featured Competitions Carousel -->
   <div class="hero-carousel-wrap" id="carouselWrap">
     <h2 style="font-size:15px;font-weight:700;color:var(--text-secondary);margin-bottom:14px;display:flex;align-items:center;gap:6px;">
-      <span>⭐</span> <span data-i18n="carousel_title">Featured Competitions</span>
+      <span data-i18n="carousel_title">Featured Competitions</span>
     </h2>
     <div style="position:relative;">
       <button class="hero-carousel-btn prev" onclick="carouselMove(-1)">‹</button>
@@ -1328,20 +1329,166 @@
 </div>
 
 <!-- ═══════════ PAGE: Explore Cities ═══════════ -->
-<div class="page" id="page-cities">
-  <div class="cities-hero">
-    <h2>Not Just Beijing & Shanghai</h2>
-    <p>China has 20+ cities with thriving innovation ecosystems, each with unique industries, incentives, and advantages. Most overseas founders only know the top 3 — you're missing 85% of the opportunity.</p>
-  </div>
-
-  <!-- City Quick Select Chips -->
-  <div class="cities-map-bar" id="citiesChips"></div>
-
-  <!-- City Detail Card -->
-  <div id="cityDetail"></div>
-</div>
 
 <!-- ═══════════ PAGE: How It Works (DIY + Concierge Merged) ═══════════ -->
+<!-- ═══════════ PAGE: Landing in China ═══════════ -->
+<div class="page" id="page-landing">
+
+  <div class="landing-hero">
+    <h2><span data-i18n="land_hero_h1">Competitions get you seen.</span><br><span data-i18n="land_hero_h2">Landing gets you paid.</span></h2>
+  </div>
+
+  <div class="landing-sec">
+    <h3 data-i18n="land_ben_t">What a city package typically includes</h3>
+    <div class="benefit-grid" id="landingBenefits"></div>
+  </div>
+
+  <div class="landing-sec">
+    <h3 data-i18n="land_gen_t">Start here: the rules that apply in every city</h3>
+    <div class="gen-card">
+      <div class="gen-routes">
+        <div class="gen-route">
+          <span class="gen-n">01</span>
+          <div>
+            <b data-i18n="land_gen_r1t">International talent parks</b>
+            <p data-i18n="land_gen_r1d">Zhongguancun, Zhangjiang, Qianhai and similar spaces built for foreign passports, with packages on par with the returnee parks.</p>
+          </div>
+        </div>
+        <div class="gen-route">
+          <span class="gen-n">02</span>
+          <div>
+            <b data-i18n="land_gen_r2t">Compete first, enter on the credential</b>
+            <p data-i18n="land_gen_r2d">A prize is treated as a talent credential. The organising committee routes winners into park resources — materially faster than applying alone.</p>
+          </div>
+        </div>
+        <div class="gen-route">
+          <span class="gen-n">03</span>
+          <div>
+            <b data-i18n="land_gen_r3t">Register a WFOE, join a general incubator</b>
+            <p data-i18n="land_gen_r3d">Enter as a company rather than as an individual. Most general incubators are open to foreign-invested entities.</p>
+          </div>
+        </div>
+      </div>
+      <div class="gen-foot">
+        <span data-i18n="land_gen_foot">Review runs one to three months — start about two months before you need the space. The document list is near-identical in every park.</span>
+        <a href="guides/entry-routes-and-application-checklist.html" target="_blank" rel="noopener" data-i18n="land_gen_link">Read the full general guide →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="landing-sec">
+    <h3 data-i18n="land_city_t">Where to land, by industry</h3>
+    <div class="city-grid" id="landingCities"></div>
+  </div>
+
+  <div class="landing-sec">
+    <h3 data-i18n="land_guide_t">Full guides: policies, parks, registration</h3>
+    <div class="guide-grid" id="landingGuides"></div>
+  </div>
+
+  <p class="landing-note" data-i18n="land_note">Policies described here are options in a district's toolkit, not entitlements. Approval is decided case by case.</p>
+
+  <div class="landing-cta">
+    <h3 data-i18n="land_cta_t">Already leaning towards a city?</h3>
+    <button class="btn-primary" onclick="startConcierge()" data-i18n="land_cta_b">Talk through a city</button>
+  </div>
+
+  <script>
+  var CIC_LANDING = {"cities":[{"city":"Beijing · Haidian","region":"Zhongguancun Science City","industries":["AI","Quantum"],"scale":"Beijing AI industry reached ¥450bn in 2025 — about half the national total; 2,500+ AI firms and ~40 AI unicorns.","tags":"Top universities · national labs · Zhongguancun Forum"},{"city":"Beijing · Changping","region":"Changping District","industries":["Biopharma","Health"],"scale":"H1 2025: biopharma revenue above ¥55bn, output above ¥22bn.","tags":"Life science clustering · synthetic biology"},{"city":"Beijing · Yizhuang","region":"Beijing Economic-Technological Development Area","industries":["Intelligent manufacturing","High-end equipment","NEV"],"scale":"2025 GDP exceeded ¥400bn, up 10.7%; industrial output up 12%.","tags":"Robotics · scenario-resource opening"},{"city":"Shanghai · Zhangjiang","region":"Zhangjiang Science City, Pudong","industries":["Integrated circuits","Biopharma","AI"],"scale":"Shanghai IC industry passed ¥300bn (2024) with 1,200+ IC firms; the park hosts ~18,000 enterprises.","tags":"National strategic platform · STAR Market · full IC chain"},{"city":"Shenzhen · Nanshan","region":"Yuehai, Hi-Tech Park, Liuxiandong","industries":["Digital fintech","AI","Robotics"],"scale":"5,500+ national high-tech enterprises; R&D spend equals 7.87% of GDP.","tags":"Unicorn corridor · 20+8 clusters · densest VC network"},{"city":"Guangzhou · Huangpu","region":"Guangzhou Development Zone","industries":["Biomedicine","AI","Integrated circuits","New materials"],"scale":"3,000+ high-tech enterprises; R&D intensity 6.81%.","tags":"Three-cities-one-island · biopharma first tier"},{"city":"Suzhou · Industrial Park","region":"Suzhou Industrial Park","industries":["Biomedicine","Nano materials","AI","High-end equipment"],"scale":"3,200+ national high-tech enterprises; 72 listed companies within SIP.","tags":"Foreign-HQ hub · nano-materials ¥100bn cluster"},{"city":"Hangzhou","region":"City West Science & Innovation Corridor","industries":["Digital economy","AI"],"scale":"2025 targets: 50+ EFLOPS compute, ¥390bn AI core revenue, ¥100bn AI funds.","tags":"Zhijiang Lab · China AI Town"},{"city":"Chengdu","region":"High-Tech Zone, Xindu, Tianfu Bio-Town","industries":["Electronic information","Equipment","AI","Aerospace","Biomedicine"],"scale":"Electronic information and equipment manufacturing each exceed ¥1tn; AI core scale ¥150bn.","tags":"Two trillion-RMB clusters · display top-3"},{"city":"Hefei","region":"Hefei High-Tech Zone, EDZ, Xinzhan","industries":["Integrated circuits","Display","AI","Quantum","PV & storage"],"scale":"8,000+ high-tech enterprises; AI industry above ¥200bn.","tags":"China Speech Valley · Quantum Avenue"}],"guides":[{"title":"10 cities, side by side","desc":"Overseas-talent entrepreneurship policies across ten cities: eligibility, awards, equity requirements, and what each city actually asks for.","href":"guides/10-cities-overseas-talent-policies.html","meta":"10 cities · full comparison"},{"title":"6 talent parks: entry rules and subsidies","desc":"What the major overseas-talent parks require before they will take you in, and what they put on the table once they do.","href":"guides/6-talent-parks-requirements-subsidies.html","meta":"6 parks · criteria + subsidies"},{"title":"Company registration and IP protection","desc":"End-to-end process for an overseas team registering a China entity — structure options, timelines, and how to protect IP while doing it.","href":"guides/company-registration-ip-protection.html","meta":"Step-by-step · entity + IP"}],"benefits":[{"title":"Talent program awards","desc":"Most districts run a named talent scheme — one-off awards, monthly allowances, or project funding once you pass review."},{"title":"Office and rent support","desc":"Talent parks commonly offer rent-free or heavily discounted space for the first 1–3 years, plus fit-out contributions."},{"title":"R&D and landing subsidies","desc":"Local R&D grants, equipment subsidies, and one-off landing grants for newly registered entities."},{"title":"Residence and talent services","desc":"Work and residence permits for founders and family, talent apartments, and schooling arrangements in some districts."}]};
+
+  (function(){
+    function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+    function isZh(){ return (typeof CURRENT_LANG !== 'undefined') && CURRENT_LANG === 'zh'; }
+
+    var ZH = {
+      benefits: {
+        "Talent program awards": { title: "人才计划奖励", desc: "多数区县设有命名人才计划——一次性奖励、月度津贴，或通过评审后的项目资助。" },
+        "Office and rent support": { title: "办公与租金支持", desc: "人才园区常见前 1–3 年免租或大幅折扣，并对合资格团队提供装修补贴。" },
+        "R&D and landing subsidies": { title: "研发与落地补贴", desc: "本地研发补助、设备补贴，以及面向新注册主体的一次性落地奖励。" },
+        "Residence and talent services": { title: "居留与人才服务", desc: "创始人及家属的工作与居留许可，部分区域还配人才公寓与子女入学安排。" }
+      },
+      cities: {
+        "Beijing · Haidian": { city: "北京 · 海淀", region: "中关村科学城", industries: ["人工智能","量子"], scale: "2025 年北京人工智能产业规模达 4500 亿元，约占全国一半；AI 企业 2500 余家，独角兽约 40 家。", tags: "顶尖高校 · 国家级实验室 · 中关村论坛" },
+        "Beijing · Changping": { city: "北京 · 昌平", region: "昌平区", industries: ["生物医药","健康产业"], scale: "2025 上半年生物医药收入超 550 亿元，产值超 220 亿元。", tags: "生命科学集群 · 合成生物" },
+        "Beijing · Yizhuang": { city: "北京 · 亦庄", region: "北京经济技术开发区", industries: ["智能制造","高端装备","新能源汽车"], scale: "2025 年 GDP 突破 4000 亿元、增长 10.7%；工业产值增长 12%。", tags: "机器人 · 场景资源开放" },
+        "Shanghai · Zhangjiang": { city: "上海 · 张江", region: "浦东张江科学城", industries: ["集成电路","生物医药","人工智能"], scale: "上海集成电路规模超 3000 亿元（2024），IC 企业 1200 余家；园区企业约 1.8 万家。", tags: "国家战略平台 · 科创板 · 全产业链" },
+        "Shenzhen · Nanshan": { city: "深圳 · 南山", region: "粤海、科技园、留仙洞", industries: ["数字金融科技","人工智能","机器人"], scale: "国家级高新技术企业 5500 余家；研发投入占 GDP 7.87%。", tags: "独角兽走廊 · 20+8 集群 · 创投最密" },
+        "Guangzhou · Huangpu": { city: "广州 · 黄埔", region: "广州开发区", industries: ["生物医药","人工智能","集成电路","新材料"], scale: "高新技术企业 3000 余家；研发强度 6.81%。", tags: "三城一岛 · 生物医药第一梯队" },
+        "Suzhou · Industrial Park": { city: "苏州 · 工业园区", region: "苏州工业园区", industries: ["生物医药","纳米新材料","人工智能","高端装备"], scale: "国家级高新技术企业 3200 余家；园区上市企业 72 家。", tags: "外资总部聚集 · 纳米千亿集群" },
+        "Hangzhou": { city: "杭州", region: "城西科创大走廊", industries: ["数字经济","人工智能"], scale: "2025 年目标：算力 50+ EFLOPS、AI 核心营收 3900 亿元、AI 基金 1000 亿元。", tags: "之江实验室 · 中国人工智能小镇" },
+        "Chengdu": { city: "成都", region: "高新区、新都、天府国际生物城", industries: ["电子信息","装备制造","人工智能","航空航天","生物医药"], scale: "电子信息与装备制造双双破万亿；AI 核心规模 1500 亿元。", tags: "两个万亿级集群 · 新型显示前三" },
+        "Hefei": { city: "合肥", region: "高新区、经开区、新站", industries: ["集成电路","新型显示","人工智能","量子","光伏储能"], scale: "高新技术企业 8000 余家；AI 产业规模超 2000 亿元。", tags: "中国声谷 · 量子大道" }
+      },
+      guides: {
+        "10 cities, side by side": { title: "10 城横向对比", desc: "十座城市的海外人才创业政策对比：资格门槛、奖励额度、持股要求，以及各城实际要求什么。", meta: "10 城 · 完整对比" },
+        "6 talent parks: entry rules and subsidies": { title: "6 大留创园：准入与补贴", desc: "主要海外人才园区在收你之前要求什么，收进来之后又愿意给什么。", meta: "6 园区 · 条件+补贴" },
+        "Company registration and IP protection": { title: "注册公司与知识产权保护", desc: "海外团队在华注册主体的完整流程：架构选择、时间表，以及如何在过程中保护 IP。", meta: "分步 · 主体+IP" }
+      }
+    };
+
+    function pick(map, key, fallback){
+      if (!isZh() || !map) return fallback;
+      return map[key] || fallback;
+    }
+
+    function paint(d){
+      var ben = document.getElementById('landingBenefits');
+      if (ben && d.benefits) {
+        ben.innerHTML = d.benefits.map(function(b){
+          var z = pick(ZH.benefits, b.title, null);
+          var t = z ? z.title : b.title, ds = z ? z.desc : b.desc;
+          return '<div class="benefit-card"><h4>'+esc(t)+'</h4><p>'+esc(ds)+'</p></div>';
+        }).join('');
+      }
+      var cities = document.getElementById('landingCities');
+      if (cities && d.cities) {
+        cities.innerHTML = d.cities.map(function(c){
+          var z = pick(ZH.cities, c.city, null);
+          var name = z ? z.city : c.city, region = z ? z.region : c.region;
+          var inds = z ? z.industries : c.industries;
+          var scale = z ? z.scale : c.scale, tags = z ? z.tags : c.tags;
+          return '<div class="city-card">'
+            + '<div><div class="city-name">'+esc(name)+'</div><div class="city-region">'+esc(region)+'</div></div>'
+            + '<div class="chips">'+(inds||[]).map(function(i){return '<span class="land-chip">'+esc(i)+'</span>';}).join('')+'</div>'
+            + '<div class="scale">'+esc(scale)+'</div>'
+            + '<div class="tags">'+esc(tags)+'</div>'
+            + '</div>';
+        }).join('');
+      }
+      var guides = document.getElementById('landingGuides');
+      if (guides && d.guides) {
+        guides.innerHTML = d.guides.map(function(g){
+          var z = pick(ZH.guides, g.title, null);
+          var t = z ? z.title : g.title, ds = z ? z.desc : g.desc, mt = z ? z.meta : g.meta;
+          return '<a class="guide-card" href="'+esc(g.href)+'" target="_blank" rel="noopener">'
+            + '<div class="g-meta">'+esc(mt)+'</div>'
+            + '<div class="g-title">'+esc(t)+'</div>'
+            + '<div class="g-desc">'+esc(ds)+'</div>'
+            + '<div class="g-go">'+(isZh() ? '打开完整指南 →' : 'Open the full guide →')+'</div>'
+            + '</a>';
+        }).join('');
+      }
+    }
+
+    var currentData = CIC_LANDING;
+
+    window.repaintLanding = function(){
+      if (window._landingInit) paint(currentData);
+    };
+
+    window.initLanding = function(){
+      if (window._landingInit) return;
+      window._landingInit = true;
+      paint(CIC_LANDING);
+      fetch('landing.json').then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(d){ if (d && d.cities && d.cities.length) { currentData = d; paint(d); } })
+        .catch(function(){ /* 本地预览时 fetch 会被浏览器拦截，用内置数据 */ });
+    };
+  })();
+  </script>
+</div>
+
 <div class="page" id="page-how">
 
   <!-- Section 1: Two Paths Overview -->
@@ -1456,7 +1603,7 @@
       </tr>
       <tr>
         <td data-i18n="conc_cost_r4l">Prize Ownership</td>
-        <td>Competition prizes, government subsidies, all honors 100% owned by your team</td>
+        <td>Competition prizes, policy subsidies,, all honors 100% owned by your team</td>
         <td class="free" data-i18n="conc_cost_r4c">All competition awards and policy benefits belong entirely to you. Service fee for full-process support is charged only upon winning, and shall be confirmed in writing.</td>
       </tr>
       <tr>
@@ -1513,20 +1660,32 @@
   <!-- Section 6: FAQ -->
   <div class="concierge-how">
     <h3 data-i18n="conc_faq_title">Common Questions</h3>
-    <p style="font-size:13px;line-height:2;color:var(--text);">
-      <strong data-i18n="conc_faq_q1">Q: Is there really no upfront cost?</strong><br>
-      <span data-i18n="conc_faq_a1">A: Yes. We do not charge any upfront deposit, service retainer, or hidden fees. We only charge a service fee when your project successfully wins a competition award. The specific fee arrangement will be confirmed in writing between both parties. No award means the entire service is free. We do not guarantee competition results; final evaluation authority rests solely with each official organizer.</span><br><br>
-      <strong data-i18n="conc_faq_q2">Q: Can I still apply directly to some competitions?</strong><br>
-      <span data-i18n="conc_faq_a2">A: Absolutely. The platform's official self-service application channel is permanently free with no mandatory bundled services. Cross-border application consulting is purely an optional value-added service for teams needing multi-competition applications and language assistance.</span><br><br>
-      <strong data-i18n="conc_faq_q3">Q: What materials do I need to prepare?</strong><br>
-      <span data-i18n="conc_faq_a3">A: You only need to fill out our unified English application form and prepare your pitch deck (PPT/PDF format), founding team profile, and basic project operational information. Our unified form already covers all standard materials required by the vast majority of competition organizers in China. Do not upload trade secrets or unpublished core technology documents — all risks from unauthorized uploads are borne by you. You must also guarantee that all submitted original materials are authentic and valid. We only provide translation and formatting compliance optimization — we do not exaggerate or fabricate project content. Before using this service, you must sign the platform service agreement and NDA online.</span><br><br>
-      <strong data-i18n="conc_faq_q4">Q: How long before I hear back?</strong><br>
-      <span data-i18n="conc_faq_a4">A: Within 2 business days of receiving complete English project materials, we complete competition matching, material translation and organization, and preliminary official liaison work. Each competition has its own independent official review cycle — typically 4-12 weeks. We promptly sync all progress updates to your personal dashboard.</span><br><br>
-      <strong data-i18n="conc_faq_q5">Q: I plan to set up a company in China after winning — can you help?</strong><br>
-      <span data-i18n="conc_faq_a5">A: Yes. We provide full-process consulting for business registration, high-level talent policy applications, industrial park site incentives, and local financial subsidy applications. A detailed pricing quote is provided before formal engagement — no hidden charges whatsoever.</span><br><br>
-      <strong data-i18n="conc_faq_q6">Q: Who handles communication with competition organizers?</strong><br>
-      <span data-i18n="conc_faq_a6">A: Your dedicated consultant handles all pre-application official liaison — including eligibility inquiries, supplementary material guidance, schedule adjustments, and result notifications. However, identity verification login and official final form submission must be completed independently by the participating team in compliance with government and competition rules.</span>
-    </p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="conc_faq_q1">Is there really no upfront cost?</div>
+        <div class="faq-a" data-i18n="conc_faq_a1">Yes. We do not charge any upfront deposit, service retainer, or hidden fees. We only charge a service fee when your project successfully wins a competition award. The specific fee arrangement will be confirmed in writing between both parties. No award means the entire service is free. We do not guarantee competition results; final evaluation authority rests solely with each official organizer.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="conc_faq_q2">Can I still apply directly to some competitions?</div>
+        <div class="faq-a" data-i18n="conc_faq_a2">Absolutely. The platform's official self-service application channel is permanently free with no mandatory bundled services. Cross-border application consulting is purely an optional value-added service for teams needing multi-competition applications and language assistance.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="conc_faq_q3">What materials do I need to prepare?</div>
+        <div class="faq-a" data-i18n="conc_faq_a3">You only need to fill out our unified English application form and prepare your pitch deck (PPT/PDF format), founding team profile, and basic project operational information. Our unified form already covers all standard materials required by the vast majority of competition organizers in China. Do not upload trade secrets or unpublished core technology documents — all risks from unauthorized uploads are borne by you. You must also guarantee that all submitted original materials are authentic and valid. We only provide translation and formatting compliance optimization — we do not exaggerate or fabricate project content. Before using this service, you must sign the platform service agreement and NDA online.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="conc_faq_q4">How long before I hear back?</div>
+        <div class="faq-a" data-i18n="conc_faq_a4">Within 2 business days of receiving complete English project materials, we complete competition matching, material translation and organization, and preliminary official liaison work. Each competition has its own independent official review cycle — typically 4-12 weeks. We promptly sync all progress updates to your personal dashboard.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="conc_faq_q5">I plan to set up a company in China after winning — can you help?</div>
+        <div class="faq-a" data-i18n="conc_faq_a5">Yes. We provide full-process consulting for business registration, high-level talent policy applications, industrial park site incentives, and local financial subsidy applications. A detailed pricing quote is provided before formal engagement — no hidden charges whatsoever.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" data-i18n="conc_faq_q6">Who handles communication with competition organizers?</div>
+        <div class="faq-a" data-i18n="conc_faq_a6">Your dedicated consultant handles all pre-application official liaison — including eligibility inquiries, supplementary material guidance, schedule adjustments, and result notifications. However, identity verification login and official final form submission must be completed independently by the participating team in compliance with government and competition rules.</div>
+      </div>
+    </div>
   </div>
 
   <!-- CTA -->
@@ -1795,165 +1954,6 @@
 </div>
 
 <!-- ═══════════ PAGE: For Organizers ═══════════ -->
-<div class="page" id="page-organizers">
-  <div class="org-hero">
-    <span class="badge-free" data-i18n="org_badge">Free for Competition Organizers</span>
-    <h2 data-i18n="org_hero_title">Reach Global Innovators. Attract World-Class Projects.</h2>
-    <p data-i18n="org_hero_sub">Your competition deserves to be seen by the best overseas startups. We bridge the language gap and put your event in front of 10,000+ global founders actively looking for China opportunities.</p>
-  </div>
-
-  <!-- Why List With Us -->
-  <div class="org-stats-row">
-    <div class="org-stat-card">
-      <div class="num">10K+</div>
-      <div class="label" data-i18n="org_stat1">Overseas Startups in Network</div>
-    </div>
-    <div class="org-stat-card">
-      <div class="num">50+</div>
-      <div class="label" data-i18n="org_stat2">Countries Represented</div>
-    </div>
-    <div class="org-stat-card">
-      <div class="num">8</div>
-      <div class="label" data-i18n="org_stat3">Languages for Promotion</div>
-    </div>
-    <div class="org-stat-card">
-      <div class="num">Free</div>
-      <div class="label" data-i18n="org_stat4">Basic Listing — Forever</div>
-    </div>
-  </div>
-
-  <!-- Benefits -->
-  <h3 style="font-size:18px;font-weight:700;text-align:center;margin-bottom:16px;" data-i18n="org_benefits_title">What You Get</h3>
-  <div class="org-benefits">
-    <div class="org-benefit">
-      <div class="benefit-icon" style="background:#eff6ff;">🌐</div>
-      <h3 data-i18n="org_b1t">Global Visibility</h3>
-      <p data-i18n="org_b1d">Your competition appears in our searchable database alongside China's top innovation contests. We promote featured events across LinkedIn, email newsletters, and partner networks — reaching founders in Boston, Berlin, Bangalore, and beyond.</p>
-    </div>
-    <div class="org-benefit">
-      <div class="benefit-icon" style="background:#f0fdfa;">📝</div>
-      <h3 data-i18n="org_b2t">English-Language Promotion</h3>
-      <p data-i18n="org_b2d">We translate your competition details into professional English — eligibility, submission requirements, prize structure, and timelines. No more lost-in-translation. Your event reads like a native English opportunity.</p>
-    </div>
-    <div class="org-benefit">
-      <div class="benefit-icon" style="background:#fffbeb;">🎯</div>
-      <h3 data-i18n="org_b3t">Quality Applicant Screening</h3>
-      <p data-i18n="org_b3d">Our platform attracts serious overseas teams actively seeking China market entry. We pre-screen for industry fit, stage, and international eligibility — so your review panel spends time on qualified candidates, not noise.</p>
-    </div>
-    <div class="org-benefit">
-      <div class="benefit-icon" style="background:#f5f3ff;">📊</div>
-      <h3 data-i18n="org_b4t">Applicant Analytics</h3>
-      <p data-i18n="org_b4d">Get monthly reports on page views, click-throughs, and applicant demographics. Understand which regions and industries are most interested in your competition — data to shape your next outreach strategy.</p>
-    </div>
-    <div class="org-benefit">
-      <div class="benefit-icon" style="background:#fef2f2;">🤝</div>
-      <h3 data-i18n="org_b5t">Investment Matchmaking</h3>
-      <p data-i18n="org_b5d">Beyond the competition — winning teams become candidates for local investment funds, industrial parks, and government talent programs. Your competition is the first touchpoint in a full innovation pipeline.</p>
-    </div>
-    <div class="org-benefit">
-      <div class="benefit-icon" style="background:#ecfdf5;">⚡</div>
-      <h3 data-i18n="org_b6t">Zero Cost, Zero Risk</h3>
-      <p data-i18n="org_b6d">Basic listing is completely free — no setup fees, no subscription, no hidden charges. We only offer optional premium promotion if you want extra visibility. You control everything.</p>
-    </div>
-  </div>
-
-  <!-- How It Works for Organizers -->
-  <h3 style="font-size:18px;font-weight:700;text-align:center;margin-bottom:16px;" data-i18n="org_steps_title">Getting Started — 3 Simple Steps</h3>
-  <div class="org-process">
-    <div class="org-step">
-      <div class="org-step-num">1</div>
-      <h4 data-i18n="org_s1t">Submit Your Competition</h4>
-      <p data-i18n="org_s1d">Fill out the quick form below with your competition name, dates, prizes, and eligibility. Takes 3 minutes.</p>
-    </div>
-    <div class="org-step">
-      <div class="org-step-num">2</div>
-      <h4 data-i18n="org_s2t">We Review & Translate</h4>
-      <p data-i18n="org_s2d">Our team verifies the details, translates into professional English, and formats for global audiences. Usually within 48 hours.</p>
-    </div>
-    <div class="org-step">
-      <div class="org-step-num">3</div>
-      <h4 data-i18n="org_s3t">Go Live & Get Applicants</h4>
-      <p data-i18n="org_s3d">Your competition goes live on Compete in China. We promote it across our channels. You start receiving qualified international applicants.</p>
-    </div>
-  </div>
-
-  <!-- CTA Buttons -->
-  <div class="org-cta-row">
-    <button class="btn-primary" onclick="document.getElementById('orgFormCard').scrollIntoView({behavior:'smooth'})" data-i18n="org_cta1">
-      List Your Competition Free &rarr;
-    </button>
-    <button class="btn-secondary" onclick="openChat()" data-i18n="org_cta2">
-      Chat with Us
-    </button>
-  </div>
-
-  <!-- Submission Form -->
-  <div class="org-form-card" id="orgFormCard">
-    <h3 data-i18n="org_form_title">List Your Competition</h3>
-    <p style="text-align:center;font-size:13px;color:var(--text-secondary);margin-bottom:16px;" data-i18n="org_form_sub">Free basic listing. We'll review and publish within 48 hours.</p>
-
-    <div class="org-form-row">
-      <input type="text" id="orgCompName" data-i18n-ph="org_name_ph" placeholder="Competition Name *" style="flex:2;">
-      <select id="orgCity" style="flex:1;" data-i18n-first="org_city_first">
-        <option value="">City *</option>
-        <option>Beijing</option><option>Shanghai</option><option>Shenzhen</option>
-        <option>Guangzhou</option><option>Hangzhou</option><option>Suzhou</option>
-        <option>Hefei</option><option>Nanjing</option><option>Xiamen</option>
-        <option>Chengdu</option><option>Xi'an</option><option>Wuhan</option>
-        <option>Other</option>
-      </select>
-    </div>
-    <div class="org-form-row">
-      <input type="text" id="orgPrize" data-i18n-ph="org_prize_ph" placeholder="Prize Pool (e.g. ¥5M total)" style="flex:1;">
-      <input type="text" id="orgDeadline" data-i18n-ph="org_deadline_ph" placeholder="Application Deadline" style="flex:1;" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">
-    </div>
-    <div class="org-form-row">
-      <input type="text" id="orgIndustry" data-i18n-ph="org_ind_ph" placeholder="Industry Focus (e.g. AI, Biotech)">
-    </div>
-    <div class="org-form-row">
-      <input type="text" id="orgWebsite" data-i18n-ph="org_web_ph" placeholder="Official Website / Registration Link *">
-    </div>
-    <div class="org-form-row">
-      <textarea id="orgDesc" data-i18n-ph="org_desc_ph" placeholder="Brief description of your competition..."></textarea>
-    </div>
-    <div class="org-form-row">
-      <input type="text" id="orgContact" data-i18n-ph="org_contact_ph" placeholder="Your Name / Organization *">
-    </div>
-    <div class="org-form-row">
-      <input type="email" id="orgEmail" data-i18n-ph="org_email_ph" placeholder="Contact Email *">
-    </div>
-    <div class="org-form-row">
-      <input type="tel" id="orgPhone" data-i18n-ph="org_phone_ph" placeholder="Phone Number * (e.g. +86 138-xxxx-xxxx)">
-    </div>
-    <div class="org-form-row">
-      <input type="text" id="orgWechat" data-i18n-ph="org_wechat_ph" placeholder="WeChat ID *">
-    </div>
-    <button class="btn-primary org-form-submit" onclick="submitOrganizerForm()" data-i18n="org_submit">Submit for Review &rarr;</button>
-    <p style="text-align:center;font-size:11px;color:var(--text-muted);margin-top:10px;" data-i18n="org_footer">By submitting, you confirm you are authorized to represent this competition. We'll email you within 48 hours.</p>
-
-    <!-- Disclaimer -->
-    <div class="org-disclaimer">
-      <strong data-i18n="org_disc_title">⚠️ Listing Disclaimer</strong><br>
-      <span data-i18n="org_disc_1">1. <strong>Information Accuracy:</strong> The submitting party must ensure all competition information is true, accurate, and complete. Any consequences arising from false information shall be borne by the submitting party.</span><br>
-      <span data-i18n="org_disc_2">2. <strong>No False Advertising:</strong> The submitting party warrants that competition promotional content contains no false, exaggerated, or misleading information. All prize amounts, eligibility criteria, and evaluation standards reflect actual conditions.</span><br>
-      <span data-i18n="org_disc_3">3. <strong>Manual Review:</strong> All competition materials are subject to manual review by the Compete in China team before publication. We reserve the right to reject or request modifications to content that does not meet our standards.</span><br>
-      <span data-i18n="org_disc_4">4. <strong>Review Timeline:</strong> Typically reviewed and published within 48 hours. For urgent requests, please contact customer service.</span>
-    </div>
-  </div>
-
-  <!-- Direct Contact -->
-  <div style="text-align:center;padding:20px 0;">
-    <p style="font-size:14px;color:var(--text-secondary);" data-i18n="org_contact">
-      Prefer to talk directly? Reach us at
-      <strong><a href="mailto:competitions@techinbridge.com">competitions@techinbridge.com</a></strong>
-      or connect on
-      <a href="https://www.linkedin.com/company/tech-in-bridge/?viewAsMember=true" target="_blank" class="social-link" style="display:inline-flex;">
-        <svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        LinkedIn
-      </a>
-    </p>
-  </div>
-</div>
 
 </div><!-- /app -->
 
@@ -2421,7 +2421,7 @@ function renderCarousel() {
   }
   if (wrap) wrap.style.display = '';
 
-  const isZh = document.documentElement.lang === 'zh';
+  const isZh = (typeof CURRENT_LANG !== 'undefined' && CURRENT_LANG === 'zh') || document.documentElement.lang === 'zh';
   track.innerHTML = featured.map((c, i) => {
     const title = isZh ? (c.titleCN || c.title) : c.title;
     const prizeShort = (c.prize || '').split('(')[0].trim();
@@ -2445,6 +2445,7 @@ function renderCarousel() {
   }
 
   carouselIndex = 0;
+  track.style.transform = 'translateX(0px)';
   startCarouselAutoplay();
 }
 
@@ -3270,7 +3271,8 @@ function updateNavAuth() {
     `;
   } else {
     // Not logged in — show Sign Up Free button
-    area.innerHTML = '<button class="nav-cta" data-i18n="nav_signup" onclick="openSignup()">Sign Up Free</button>';
+      var _nSignup = (typeof I18N !== 'undefined' && I18N[CURRENT_LANG] && I18N[CURRENT_LANG]['nav_signup']) || 'Sign Up Free';
+      area.innerHTML = '<button class="nav-cta" data-i18n="nav_signup" onclick="openSignup()">' + _nSignup + '</button>';
   }
 }
 
@@ -3610,21 +3612,13 @@ function showPage(name) {
   // Scroll to top so user always sees the new page from the beginning
   window.scrollTo({ top: 0, behavior: 'auto' });
 
-  // Init cities page on first visit
-  if (name === 'cities' && !window._citiesInit) {
-    initCities();
-    window._citiesInit = true;
+  // Init landing page on first visit
+  if (name === 'landing' && typeof window.initLanding === 'function') {
+    window.initLanding();
   }
   // Auto-render dashboard
   if (name === 'dashboard') {
     renderDashboard();
-  }
-  // Auto-scroll to CTA on How It Works page
-  if (name === 'how') {
-    setTimeout(function() {
-      var cta = document.querySelector('.concierge-cta');
-      if (cta) cta.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }, 400);
   }
 }
 
@@ -4973,11 +4967,36 @@ var I18N = {
   zh: {
     // Nav
     nav_comp: '赛事',
-    nav_cities: '探索城市',
-    nav_org: '主办方入驻',
+  nav_landing: '落地中国',
     nav_how: '如何运作',
     nav_dash: '赛事进度',
+    hero_cta1: '开始探索 <span class="arrow">→</span>',
+    hero_cta2: '如何运作',
     nav_signup: '免费注册',
+
+    // Landing in China
+    land_hero_h1: '赛事让人看见你。',
+    land_hero_h2: '落地才让人付你钱。',
+    land_ben_t: '一个城市礼包通常包含什么',
+    land_ben_s: '几乎所有地区都会在这四件事上竞争。金额、门槛和资格规则各不相同——而你能实际用上哪一条，取决于团队画像和注册方式。',
+    land_gen_t: '先看这里：每个城市都适用的规则',
+    land_gen_s: '在比较城市之前，有两个事实决定园区的门能否打开：多数海归创业园不直接接收外籍创始团队，而合规路径只有三条。',
+    land_city_t: '按产业选择落地城市',
+    land_city_s: '产业集群画像来自各地官方政策文件与产业数据。核实一个，增加一个。',
+    land_guide_t: '完整指南：政策、园区、注册',
+    land_guide_s: '卡片背后的细节——横向对比、准入条件、材料顺序。',
+    land_note: '这里描述的政策是各地工具箱里的可选项，不是应得权利。批复逐案决定。',
+    land_cta_t: '心里已经有倾向的城市了？',
+    land_cta_p: '告诉我们是哪一座，我们可以往下聊——那家园区实际要什么、情况相近的团队拿到过什么、你需要准备哪些材料。我们不会假装一通30分钟的电话能给出结论，它能给出的是该问的问题。',
+    land_cta_b: '聊聊具体城市',
+    land_gen_r1t: '国际人才创业园',
+    land_gen_r1d: '中关村、张江、前海等地设有面向外籍的专属空间，福利与免租政策与传统海归园区基本持平。',
+    land_gen_r2t: '先参赛，凭资质入园',
+    land_gen_r2d: '奖项被视为人才资质，组委会会统一对接园区资源，比自行申报快得多。',
+    land_gen_r3t: '注册外商独资企业，入驻综合孵化器',
+    land_gen_r3d: '以企业而非个人身份申请；国内多数综合孵化器对外资企业开放。',
+    land_gen_foot: '园区审核通常一到三个月，建议在需要场地前约两个月启动。各园区要的材料几乎一样。',
+    land_gen_link: '查看完整通用指南 →',
 
     // Hero
     hero_title: '在中国竞技，与中国共成长。',
@@ -5010,7 +5029,7 @@ var I18N = {
     // How It Works (merged)
     how_title: '两种参赛方式',
     how_s1t: 'DIY — 自助报名',
-    how_s1d: '浏览中国官方创新创业大赛。点击"立即报名"直接跳转至各赛事官方政府注册页面。你的团队自行填写表格、追踪进度，并保留所有奖金、政策补贴和荣誉的100%。<strong>永久免费。</strong>',
+    how_s1d: '浏览中国官方创新创业大赛。点击"立即报名"直接跳转至各赛事官方注册页面。你的团队自行填写表格、追踪进度，并保留所有奖金、政策补贴和荣誉的100%。<strong>永久免费。</strong>',
     how_s2t: '赛事报名 — 跨境支持',
     how_s2d: '我们提供统一的双语项目归档、中文报名材料规范化、官方文件翻译、智能赛事匹配及组委会对接支持。<strong>零前期服务费。</strong>仅在你通过我们全流程服务成功获奖后，收取服务费。具体服务费标准另行书面确认。⚠️ 重要提示：身份核验、官方系统登录及最终表单提交须由创始团队按官方竞赛规则独立完成。',
 
@@ -5082,9 +5101,9 @@ var I18N = {
     org_disc_4: '4. <strong>Review Timeline:</strong> Typically reviewed and published within 48 hours. For urgent requests, please contact customer service.',
 
     // Concierge page
-    conc_title: '🎯 一份项目档案，多赛匹配，零前期费用。',
+    conc_title: '一份项目档案，多赛匹配，零前期费用。',
     conc_sub: '我们帮助海外创业团队克服语言障碍和信息鸿沟。只需填写我们的统一英文项目表单，我们将你的创业材料规范化为符合中国各地竞赛要求的中文申请文件。专注于你的核心产品和技术——我们为你匹配合适的官方创新创业大赛，并提供端到端的报名指导。',
-    conc_tagline1: '💡 不只是参赛——这是你进入中国创新与投资生态的第一个入口。',
+    conc_tagline1: '不只是参赛——这是你进入中国创新与投资生态的第一个入口。',
     conc_tagline2: '参加官方创新创业大赛是全球创业团队对接产业园、投资机构、国家人才计划和中国完整供应链的最高效、最低成本方式。通过我们的平台，你可以逐步建立品牌影响力、进行跨区域市场调研，并为未来进入中国市场和投资落地奠定基础。',
     conc_why_title: '为什么选择赛事服务？',
     conc_why_sub: '参加中国赛事很复杂。我们让它变得简单。',
@@ -5096,7 +5115,7 @@ var I18N = {
     conc_adv3d: '每一次竞赛申报都是一次官方品牌曝光机会。符合条件的优质项目将被推荐给竞赛主办区域的招商机构、产业孵化器和VC机构。即使未获奖，优秀项目也可能获得跨区域产业合作机会——以最低成本构建中国市场的品牌存在感和业务拓展基础。',
     conc_adv4t: '智能赛事与政策匹配',
     conc_adv4d: '我们根据你项目的产业领域、发展阶段、核心技术及意向落地地区，智能筛选适合的创新创业大赛、高层次人才补贴项目和产业孵化扶持政策，同时整理竞赛报名资格要求及政策福利详情——帮助你避免无效申报，节省时间。',
-    conc_cost_title: '💰 费用对比：自己报名 vs. 赛事服务',
+    conc_cost_title: '费用对比：自己报名 vs. 赛事服务',
     conc_cost_h1: '',
     conc_cost_h2: '自己报名 (DIY)',
     conc_cost_h3: '赛事服务',
@@ -5111,7 +5130,7 @@ var I18N = {
     conc_cost_r5l: '多赛策略',
     conc_cost_r5c: '一次英文项目档案提交即可复用于多场竞赛——大幅减少重复工作。',
     conc_cost_note: '* 平台"立即报名"直投通道永久免费，不捆绑任何增值服务。所有咨询增值服务均为可选。',
-    conc_steps_title: '🔄 如何运作 — 5个简单步骤',
+    conc_steps_title: '如何运作 — 5个简单步骤',
     conc_s1t: '注册账号',
     conc_s1d: '快速邮箱注册，独立设置密码。10秒内完成基本身份验证。',
     conc_s2t: '签署合规协议',
@@ -5122,16 +5141,16 @@ var I18N = {
     conc_s4d: '我们筛选与你项目匹配的合规竞赛，并在你的英文材料基础上完成文件翻译、中文申报格式优化及官方申报规则解读——协助组委会沟通以核实材料合规性。⚠️ 规则提示：身份核验及官方系统最终提交须由创始团队独立完成。',
     conc_s5t: '实时进度追踪',
     conc_s5d: '随时在个人看板查看所有已提交项目的评审进度。我们实时同步每场竞赛的评审节点、入围公告及最终获奖通知。',
-    conc_faq_title: '❓ 常见问题',
-    conc_faq_q1: 'Q: 真的没有前期费用吗？',
-    conc_faq_a1: 'A: 是的。我们不收取任何前期押金、服务聘用费或隐性费用。仅在你的项目成功获得竞赛奖项后，才收取服务费。具体服务费标准根据服务范围另行书面确认。未获奖则全部服务免费。我们不保证竞赛结果；最终评审权完全属于各官方组委会。',
-    conc_faq_q2: 'Q: 我还能自己直接报名吗？',
-    conc_faq_a2: 'A: 完全可以。平台官方自助报名通道永久免费，不强制捆绑任何服务。跨境申报咨询纯粹是为需要多赛申报和语言辅助的团队提供的可选增值服务。',
-    conc_faq_q3: 'Q: 需要准备什么材料？',
-    conc_faq_a3: 'A: 你只需填写我们的统一英文申报表单，并准备路演PPT（PPT/PDF格式）、创始团队简介和基本项目运营信息。我们的统一表单已涵盖中国绝大多数竞赛组委会要求的所有标准材料。切勿上传商业秘密或未公开的核心技术文件——因擅自上传产生的一切风险由你自行承担。你还须保证所有提交原始材料的真实性、有效性。我们仅提供翻译和格式合规优化——不对项目内容进行夸大或虚构。使用本服务前须在线签署平台服务协议和保密协议。',
-    conc_faq_q4: 'Q: 多久能收到回复？',
-    conc_faq_a4: 'A: 在收到完整的英文项目材料后2个工作日内，我们完成竞赛匹配、材料翻译整理和初步官方对接工作。每场竞赛有其独立的官方评审周期——通常4-12周。我们及时将所有进度更新同步至你的个人看板。',
-    conc_cta: '🚀 免费开始使用',
+    conc_faq_title: '常见问题',
+    conc_faq_q1: '真的没有前期费用吗？',
+    conc_faq_a1: '是的。我们不收取任何前期押金、服务聘用费或隐性费用。仅在你的项目成功获得竞赛奖项后，才收取服务费。具体服务费标准根据服务范围另行书面确认。未获奖则全部服务免费。我们不保证竞赛结果；最终评审权完全属于各官方组委会。',
+    conc_faq_q2: '我还能自己直接报名吗？',
+    conc_faq_a2: '完全可以。平台官方自助报名通道永久免费，不强制捆绑任何服务。跨境申报咨询纯粹是为需要多赛申报和语言辅助的团队提供的可选增值服务。',
+    conc_faq_q3: '需要准备什么材料？',
+    conc_faq_a3: '你只需填写我们的统一英文申报表单，并准备路演PPT（PPT/PDF格式）、创始团队简介和基本项目运营信息。我们的统一表单已涵盖中国绝大多数竞赛组委会要求的所有标准材料。切勿上传商业秘密或未公开的核心技术文件——因擅自上传产生的一切风险由你自行承担。你还须保证所有提交原始材料的真实性、有效性。我们仅提供翻译和格式合规优化——不对项目内容进行夸大或虚构。使用本服务前须在线签署平台服务协议和保密协议。',
+    conc_faq_q4: '多久能收到回复？',
+    conc_faq_a4: '在收到完整的英文项目材料后2个工作日内，我们完成竞赛匹配、材料翻译整理和初步官方对接工作。每场竞赛有其独立的官方评审周期——通常4-12周。我们及时将所有进度更新同步至你的个人看板。',
+    conc_cta: '免费开始使用',
     conc_cta_sub: '无需信用卡 · 无强制合约 · 咨询赛事服务随时可取消',
 
     // LinkedIn Newsletter CTA
@@ -5199,10 +5218,10 @@ var I18N = {
     conc_adv5d: '你的专属顾问全程协助申报前的组委会对接：包括参赛资格核实、补充材料指导、赛程变更提醒、实时评审结果更新及所有官方反馈传达。你可以完全专注于产品迭代和业务运营。',
     conc_adv6t: '一站式中国市场落地咨询',
     conc_adv6d: '若你在参赛后计划在中国注册公司并运营，我们提供全流程咨询：工商注册、高层次人才落户申请、产业园区入驻优惠及地方财政补贴申报。正式合作前提供详细透明报价——全程无任何隐性收费。',
-    conc_faq_q5: 'Q: 获奖后我计划在中国设立公司 — 你们能帮忙吗？',
-    conc_faq_a5: 'A: 可以。我们提供工商注册、高层次人才政策申请、产业园区入驻优惠及地方财政补贴申报的全流程咨询。正式合作前提供详细报价——全程无任何隐性收费。',
-    conc_faq_q6: 'Q: 谁负责与赛事组委会沟通？',
-    conc_faq_a6: 'A: 你的专属顾问负责所有申报前的官方对接——包括资格咨询、补充��料指导、赛程调整和结果通知。但身份验证登录及官方最终表单提交须由参赛团队按照政府和竞赛规则独立完成。',
+    conc_faq_q5: '获奖后我计划在中国设立公司 — 你们能帮忙吗？',
+    conc_faq_a5: '可以。我们提供工商注册、高层次人才政策申请、产业园区入驻优惠及地方财政补贴申报的全流程咨询。正式合作前提供详细报价——全程无任何隐性收费。',
+    conc_faq_q6: '谁负责与赛事组委会沟通？',
+    conc_faq_a6: '你的专属顾问负责所有申报前的官方对接——包括资格咨询、补充��料指导、赛程调整和结果通知。但身份验证登录及官方最终表单提交须由参赛团队按照主办方和竞赛规则独立完成。',
   }
 };
 
@@ -5210,6 +5229,7 @@ function applyLanguage(lang) {
   CURRENT_LANG = lang;
   localStorage.setItem('cic_lang', lang);
   var isZh = (lang === 'zh');
+  document.body.classList.toggle('lang-zh', isZh);
   var btn = document.getElementById('langToggle');
   if (btn) btn.textContent = isZh ? 'EN' : '中文';
   document.title = isZh
@@ -5219,14 +5239,21 @@ function applyLanguage(lang) {
     var key = el.getAttribute('data-i18n');
     // CMS zh translations take priority over hardcoded I18N
     var t = (isZh && window._cmsI18n && window._cmsI18n[key]) || (I18N[lang] && I18N[lang][key]);
-    if (!t) return;
+    if (!t) {
+      // no translation: restore the original English markup
+      if (lang === 'en' && el.__enHtml !== undefined && el.innerHTML !== el.__enHtml) el.innerHTML = el.__enHtml;
+      return;
+    }
     var pureText = true;
     for (var i = 0; i < el.childNodes.length; i++) {
       if (el.childNodes[i].nodeType === 1 && !el.childNodes[i].getAttribute('data-i18n')) {
         pureText = false; break;
       }
     }
+    // snapshot the English markup right before the first translation
+    if (el.__enHtml === undefined) el.__enHtml = el.innerHTML;
     if (pureText) el.textContent = t;
+    else el.innerHTML = t;
   });
   document.querySelectorAll('[data-i18n-ph]').forEach(function(el) {
     var key = el.getAttribute('data-i18n-ph');
@@ -5249,12 +5276,19 @@ function applyLanguage(lang) {
       '<span data-i18n="chat_m4">' + (d['chat_m4']||'· Account and materials') + '</span>';
   }
   if (typeof competitions !== 'undefined' && typeof renderCards === 'function') renderCards(competitions);
+  if (typeof renderCarousel === 'function' && document.getElementById('carouselTrack')) renderCarousel();
+  if (typeof window.repaintLanding === 'function') window.repaintLanding();
 }
 
 function toggleLanguage() { var next = (CURRENT_LANG === 'en') ? 'zh' : 'en'; applyLanguage(next); }
 
 
 // ═════════ INIT ═════════
+// Snapshot the original English markup so switching back to EN restores it
+document.querySelectorAll('[data-i18n]').forEach(function(el) {
+  if (el.__enHtml === undefined) el.__enHtml = el.innerHTML;
+});
+
 applyLanguage(CURRENT_LANG);
 loadCompetitions();
 
@@ -5379,9 +5413,9 @@ function getChatReply(msg) {
     return `You can list your competition for <b>free</b> on our <a href="javascript:showPage('organizers')" style="color:var(--accent);">For Organizers</a> page. Just fill out the form with your competition details, and we'll review, translate, and publish within 48 hours!`;
   }
   if (lower.includes('contact') || lower.includes('human') || lower.includes('real person') || lower.includes('talk')) {
-    return 'You can reach our team directly at <b>competitions@techinbridge.com</b>. We typically respond within 24 hours. You can also connect with us on <a href="https://www.linkedin.com/company/tech-in-bridge/?viewAsMember=true" target="_blank" style="color:var(--accent);">LinkedIn</a>.';
+    return 'You can reach our team directly at <b>ice@techinbridge.com</b>. We typically respond within 24 hours. You can also connect with us on <a href="https://www.linkedin.com/company/tech-in-bridge/?viewAsMember=true" target="_blank" style="color:var(--accent);">LinkedIn</a>.';
   }
-  return `Thanks for your message! I'm a demo assistant, so my knowledge is limited. For detailed questions, the best way is to email us at <b>competitions@techinbridge.com</b> — our team responds quickly and can give you specific guidance. 😊`;
+  return `Thanks for your message! I'm a demo assistant, so my knowledge is limited. For detailed questions, the best way is to email us at <b>ice@techinbridge.com</b> — our team responds quickly and can give you specific guidance. 😊`;
 }
 
 function escapeHtml(str) {
